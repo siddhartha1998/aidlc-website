@@ -1,0 +1,21 @@
+{
+  "name": "aidlc-website",
+  "version": "1.0.0",
+  "description": "Documentation website for the AIDLC framework",
+  "scripts": {
+    "sync": "node scripts/sync-content.mjs",
+    "build": "node scripts/build.mjs",
+    "dev": "node scripts/serve.mjs --watch",
+    "preview": "node scripts/serve.mjs",
+    "release": "npm run sync && npm run build"
+  },
+  "type": "module",
+  "dependencies": {
+    "highlight.js": "^11.13.0",
+    "marked": "^18.4.2"
+  },
+  "private": true,
+  "engines": {
+    "node": ">=18"
+  }
+}
