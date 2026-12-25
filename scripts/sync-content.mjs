@@ -23,6 +23,7 @@ if (!fs.existsSync(path.join(src, 'VERSION'))) {
 const include = [
   /^README\.md$/,
   /^CHANGELOG\.md$/,
+  /^CONTRIBUTING\.md$/,
   /^VERSION$/,
   /^docs\/.+\.md$/,
   /^standards\/[^/]+\/[^/]+\.md$/,

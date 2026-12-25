@@ -26,6 +26,7 @@ export default {
         { src: 'docs/GETTING-STARTED.md', slug: 'getting-started', title: 'Getting started' },
         { src: 'docs/ADOPTION.md', slug: 'adoption', title: 'Adopting in a project' },
         { src: 'docs/CONNECT.md', slug: 'connect', title: 'Board & repo connection' },
+        { src: 'CONTRIBUTING.md', slug: 'contributing', title: 'Contributing' },
       ],
     },
     {
