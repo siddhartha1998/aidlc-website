@@ -2,11 +2,12 @@
 // Edit this file to rename the site, point at another repository, or reorder the docs.
 
 export default {
-  name: 'AIDLC',
-  fullName: 'aidlc',
-  tagline: 'The AI-assisted development lifecycle',
+  // The brand. The command, its files and the repositories keep the name aidlc.
+  name: 'AA-SDLC',
+  fullName: 'AA-SDLC',
+  tagline: 'The Agent-Assisted Software Development Life Cycle',
   description:
-    'One framework any project adopts, in any language, with any AI coding agent. Every role gets a defined part in the cycle, the agents get guardrails that bind them, and every phase has an owner who signs its output.',
+    'AA-SDLC, the Agent-Assisted Software Development Life Cycle: one framework any project adopts, in any language, with any AI coding agent. Every role gets a defined part in the cycle, the agents get guardrails that bind them, and every phase has an owner who signs its output.',
 
   // Where the framework's source lives. Links to files the site does not render go here.
   repo: 'https://github.com/siddhartha1998/aidlc-framework',

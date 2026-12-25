@@ -1,4 +1,4 @@
-/* AIDLC website — client behaviour. No dependencies. */
+/* AA-SDLC website — client behaviour. No dependencies. */
 (function () {
   'use strict';
 
